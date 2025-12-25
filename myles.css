@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: skyblue;
+}
+.value{
+    margin: 0;
+    padding: 1rem;
+    background-color: white;
+    justify-content: space-around;
+    font-style: normal;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    display: flex;
+}
+.hero{
+    background: url(images\ \(1\).jpeg);
+    background-size: 300px;
+    background-repeat: no-repeat;
+    color: white;
+    
+}
+.hero button{
+    width: 80px;
+    height: 60px;
+    color: wheat;
+    background-color: indigo;
+}
+.destination{
+    display: grid;
+    grid-template-columns: 100px;
+    grid-template-rows:  200px ;
+}
+.destination button{
+    background-color: lightblue;
+    color: blue;
+}
+.tour{
+    background-color: blue;
+    margin: 0;
+    padding: 0;
+    width: 200px;
+    
+}
+.tour h4{
+    color: orange;
+}
+.tour li{
+    color:white;
+}
+.contact{
+    background-color: red;
+    width: 200px;
+}
